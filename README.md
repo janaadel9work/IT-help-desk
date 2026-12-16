@@ -10,3 +10,13 @@ A simple online help desk for the university, accessed through a web browser.
 - IT staff see all requests in one shared list
 - Students can check progress without contacting IT again
 - The service is hosted in the cloud, so it is available anytime from any device
+
+## Target Users
+- Students who need IT support
+- Instructors who report classroom equipment problems
+- IT support staff who handle requests
+
+## Benefits
+- Faster responses because requests are organised in one place
+- Students can track their request instead of waiting without updates
+- Less repeated work for IT staff, who can see common problems
